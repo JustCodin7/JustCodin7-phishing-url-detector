@@ -1,4 +1,5 @@
 # Phishing URL Detector
+![Demo](demo.gif)
 
 A Python command-line tool that analyzes a URL and flags signs of phishing using simple, explainable heuristics — no machine learning, no external datasets, just clear rules a human can reason about.
 
